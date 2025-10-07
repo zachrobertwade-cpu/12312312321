@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Nyx | Games</title>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.fog.min.js"></script>
+
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <link rel="icon" type="image/x-icon" href="icon.png">
+      <link rel="manifest" href="/manifest.json">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+      <link href="style.css" rel="stylesheet">
+      <link href="css/games.css" rel="stylesheet">
+      
+     
+   </head>
+   <body>
+      <div id="vanta-bg"></div>
+      <div id="content2">
+         
+         <div class="top-bar">
+            <div class="left-section">
+               <img src="icon.png" alt="icon">
+               <a href="index.html" class="span-link"><span>Nyx</span></a>
+            </div>
+            <div class="right-section">
+                <a href="index.html">
+               <i class="fas fa-house"></i> Back to Home
+               </a>
+            </div>
+         </div>
+
+         <h2>Games:</h2>
+         <div class="input-container">
+   <i class="fa fa-search"></i>
+   <input type="text" id="searchBar" class="input" placeholder="Search games..." onkeyup="filterGames()">
+</div>
+
+     
+         <div class="button-container">
+            <a href="games/slope/embed.html"><button class="cloak-button">Slope</button></a>
+            <a href="games/slope2/"><button class="cloak-button">Slope 2</button></a>
+            <a href="games/dogeminer/embed.html"><button class="cloak-button">Dogeminer</button></a>
+            <a href="games/run/"><button class="cloak-button">Run</button></a>
+            <a href="games/run2/"><button class="cloak-button">Run 2</button></a>
+            <a href="games/run3/"><button class="cloak-button">Run 3</button></a>
+            <a href="games/basketballstars/embed.html"><button class="cloak-button">Basketball Stars</button></a>
+            <a href="games/eagler/embed.html"><button class="cloak-button">Eaglercraft 1.5.2</button></a>
+            <a href="games/eagler2/embed.html"><button class="cloak-button">Eaglercraft 1.8.8</button></a>
+            <a href="games/redvsblue/embed.html"><button class="cloak-button">Red vs Bluez</button></a>
+            <a href="games/learntofly/"><button class="cloak-button">Learn To Fly</button></a>
+            <a href="games/learntofly2/"><button class="cloak-button">Learn To Fly 2</button></a>
+            <a href="games/learntofly3/"><button class="cloak-button">Learn To Fly 3</button></a>
+            <a href="games/monkeymart/embed.html"><button class="cloak-button">Monkeymart</button></a>
+            <a href="games/ducklife/1/embed.html"><button class="cloak-button">Ducklife</button></a>
+            <a href="games/ducklife/2/embed.html"><button class="cloak-button">Ducklife 2</button></a>
+            <a href="games/ducklife/3/embed.html"><button class="cloak-button">Ducklife 3</button></a>
+            <a href="games/ducklife/4/"><button class="cloak-button">Ducklife 4</button></a>
+            <a href="games/ducklife/5/embed.html"><button class="cloak-button">Ducklife 5</button></a>
+            <a href="games/ducklife/6/"><button class="cloak-button">Ducklife 6</button></a>
+            <a href="games/papasgames/bakeria/"><button class="cloak-button">Papa's Bakeria</button></a>
+            <a href="games/papasgames/cupcakeria/"><button class="cloak-button">Papa's Cupcakeria</button></a>
+            <a href="games/papasgames/donuteria/"><button class="cloak-button">Papa's Donuteria</button></a>
+            <a href="games/papasgames/freezeria/"><button class="cloak-button">Papa's Freezeria</button></a>
+            <a href="games/papasgames/hot-doggeria/"><button class="cloak-button">Papa's Hot Doggeria</button></a>
+            <a href="games/papasgames/pancakeria/"><button class="cloak-button">Papa's Pancakeria</button></a>
+            <a href="games/papasgames/wingeria/"><button class="cloak-button">Papa's Wingeria</button></a>
+            <a href="games/1v1lol/"><button class="cloak-button">1v1.LOL</button></a>
+            <a href="games/tinyfishing/embed.html"><button class="cloak-button">Tiny Fishing</button></a>
+            <a href="games/bitlife/embed.html"><button class="cloak-button">Bitlife</button></a>
+            <a href="games/eggycar/"><button class="cloak-button">Eggy Car</button></a>
+            <a href="games/10minstilldawn/"><button class="cloak-button">10 Minutes Till Dawn</button></a>
+            <a href="games/amongus/embed.html"><button class="cloak-button">Among Us Fangame</button></a>
+            <a href="games/FNAF/1/embed.html"><button class="cloak-button">FNAF 1</button></a>
+            <a href="games/FNAF/2/embed.html"><button class="cloak-button">FNAF 2</button></a>
+            <a href="games/FNAF/3/"><button class="cloak-button">FNAF 3</button></a>
+            <a href="games/FNAF/4/embed.html"><button class="cloak-button">FNAF 4</button></a>
+            <a href="games/FNAF/5/"><button class="cloak-button">FNAF 5</button></a>
+
+
+
+
+
+
+
+
+
+
+
+          
+
+         </div>
+
+        
+  </div>
+
+      
+
+      
+
+      <script src="uv/uv.bundle.js" charset="UTF-8" defer></script>
+      <script src="uv/uv.config.js" charset="UTF-8" defer></script>
+      <script src="register-sw.js" charset="UTF-8" defer></script>
+      <script src="search.js" charset="UTF-8" defer></script>
+      <script src="index.js" charset="UTF-8" defer></script>
+      <script src="js/vantabg.js" charset="UTF-8" defer></script>
+      <script src="js/tabcloak.js" charset="UTF-8" defer></script>
+      <script src="js/filtergames.js" charset="UTF-8" defer></script>
+   </body>
+</html>

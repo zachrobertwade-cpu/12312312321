@@ -1,0 +1,6 @@
+services:
+  - name: Nyx
+    type: web
+    env: static
+    branch: main
+    staticPublishPath: .
